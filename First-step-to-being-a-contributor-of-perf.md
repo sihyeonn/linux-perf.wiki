@@ -7,7 +7,7 @@ Welcome to the linux-perf wiki!
 
 
 # Process to contribute
-## Setting Perf
+## Set Perf
 1. Make your own repository in [here](https://github.com/new) to your account, and then make your own repository.
 e.g.
 ```
@@ -37,7 +37,7 @@ $ sudo make EXTRA_CFLAGS='-pg'
 $ sudo make install EXTRA_CFLAGS='-pg'
 ```
 
-## Setting Git email
+## Set Git email
 1. Install git-email
 ```
 $ sudo apt-get install git-email
