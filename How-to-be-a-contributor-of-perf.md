@@ -77,7 +77,7 @@ $ git commit -m "perf top: Document missing options
 $ git format-patch -1
 ```
 
-4. Send a patch email.
+4. Send a patch email. e.g.
 ```
 $ git send-email --to "Arnaldo Carvalho de Melo <acme@kernel.org>" \
 --cc "linux-kernel@vger.kernel.org" \
