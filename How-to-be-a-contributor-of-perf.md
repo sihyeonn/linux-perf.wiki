@@ -6,7 +6,7 @@ Welcome to the linux-perf wiki!
 * Kernel : 4.10.0-37-generic
 
 
-# Setting for contribution
+# Process to contribute
 ## Setting Perf
 1. Make your own repository in here(https://github.com/new) to your account, and then make git clone your own repository.
 e.g.
