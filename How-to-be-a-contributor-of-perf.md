@@ -8,7 +8,7 @@ Welcome to the linux-perf wiki!
 
 # Process to contribute
 ## Setting Perf
-1. Make your own repository in here(https://github.com/new) to your account, and then make git clone your own repository.
+1. Make your own repository in [here](https://github.com/new) to your account, and then make git clone your own repository.
 e.g.
 ```
 $ git clone https://github.com/sihyeonn/linux-perf.git
