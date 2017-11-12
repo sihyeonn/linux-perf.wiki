@@ -8,7 +8,7 @@ Welcome to the linux-perf wiki!
 
 # Process to contribute
 ## Setting Perf
-1. Make your own repository in [here](https://github.com/new) to your account, and then make git clone your own repository.
+1. Make your own repository in [here](https://github.com/new) to your account, and then make your own repository.
 e.g.
 ```
 $ git clone https://github.com/sihyeonn/linux-perf.git
@@ -56,7 +56,7 @@ $ git config --global sendemail.smtpencryption tls
 
 3. Change your account access for git-email in [here](https://support.google.com/accounts/answer/6010255?hl=en).
 
-## Do you work!
+## Do your work!
 When you work for contribution, you'd better use git tools. ```$ git show```, ```$ git log```, ```$ git blame```, ```$ git diff```, etc.
 
 ## Send patch files
